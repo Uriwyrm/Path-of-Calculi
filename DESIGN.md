@@ -1,0 +1,1 @@
+The problem is being able to accurately and quickly estimate a well planed out path and optimize it. This program will be created in Godot as it is something I am familiar with this would be used by drivers and general non-webdev programing.
