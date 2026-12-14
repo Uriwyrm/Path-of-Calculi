@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://nuklkfpk72c4"]
+
+[ext_resource type="Script" uid="uid://bhgrdqkgfniwo" path="res://pathfinder.gd" id="1_flc3h"]
+
+[node name="Pather" type="Node2D" unique_id=546631774]
+script = ExtResource("1_flc3h")
