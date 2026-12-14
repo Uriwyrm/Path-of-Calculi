@@ -6,4 +6,4 @@ This repository shall be split into three parts:<br>
 (2) an export folder to hold mac, web app/html (if possible) and windows exports <br>
 (3) documentation 
 
-Any and all extra information is located in the documentation folder.
+
