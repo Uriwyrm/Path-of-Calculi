@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://nuklkfpk72c4"]
+
+[ext_resource type="Script" uid="uid://cwa0h2g2m4evw" path="res://pathfinder.gd" id="1_6ahjm"]
+[ext_resource type="PackedScene" uid="uid://b5myv1i7p46qc" path="res://scenes/robot.tscn" id="2_y8lti"]
+[ext_resource type="PackedScene" uid="uid://b1fasdonaqr3m" path="res://scenes/target.tscn" id="3_gdu2c"]
+
+[node name="Pather" type="Node2D" unique_id=546631774]
+script = ExtResource("1_6ahjm")
+
+[node name="Robot" parent="." unique_id=710122109 instance=ExtResource("2_y8lti")]
+position = Vector2(611, 267)
+
+[node name="Target" parent="." unique_id=888907959 instance=ExtResource("3_gdu2c")]
+position = Vector2(556, 327)
+
+[node name="Line2D" type="Line2D" parent="." unique_id=607153944]
