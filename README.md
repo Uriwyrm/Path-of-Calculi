@@ -6,7 +6,7 @@ This repository shall be split into three parts:<br>
 (2) an export folder to hold mac, web app/html (if possible) and windows exports <br>
 (3) documentation just to store some resources and to hold DESIGN.md
 
-<b>demo video</b>: 
+<b>demo video</b>: <a href = "https://www.youtube.com/watch?v=nQXAKu0sa-E&feature=youtu.be">video link</a>
 <br>No audio sorry.
 
 <h4>Text explanation: </h4>
