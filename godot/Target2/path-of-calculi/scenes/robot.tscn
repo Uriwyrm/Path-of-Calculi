@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://b5myv1i7p46qc"]
+
+[ext_resource type="Script" uid="uid://b1yfmthp3qvwl" path="res://movementController.gd" id="1_dfm56"]
+[ext_resource type="Texture2D" uid="uid://ou3o3m6ps6tx" path="res://assets/BlipBase.png" id="2_yhfw1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ru5oq"]
+size = Vector2(64, 64)
+
+[node name="Robot" type="Node2D" unique_id=710122109]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=723710491]
+script = ExtResource("1_dfm56")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=1739398977]
+scale = Vector2(4, 4)
+texture = ExtResource("2_yhfw1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1655579306]
+shape = SubResource("RectangleShape2D_ru5oq")
