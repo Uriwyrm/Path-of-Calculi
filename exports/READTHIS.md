@@ -1,0 +1,1 @@
+currently many exports aren't working and I'm debuging it while I migght not be able to fix it go to <a href ="https://uriwyrm.itch.io/path-of-calculi"> https://uriwyrm.itch.io/path-of-calculi</a>  if it prompts you for a password type 1515
